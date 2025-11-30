@@ -1,0 +1,16 @@
+streamlit
+langchain==0.3.13
+langchain-community==0.3.13
+langchain-core==0.3.28
+langchain-ollama==0.2.0
+arcgis==2.3.0
+mcp
+python-dotenv
+watchdog
+tenacity
+packaging<25
+aiohttp
+numpy<2
+PyYAML
+requests
+SQLAlchemy
